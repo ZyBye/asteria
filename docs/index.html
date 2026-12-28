@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Asteria Launcher, a Roblox bootstrapper for Windows</title>
+<meta name="description" content="A Roblox bootstrapper with FastFlags, custom crosshairs, loading screens and playtime tracking.">
+<link rel="icon" href="assets/favicon.png">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="stars" aria-hidden="true"></canvas>
+<header class="wrap">
+  <a class="brand" href="#"><img src="assets/logo.png" alt="">Asteria</a>
+  <nav><a href="#inside">Features</a><a href="https://github.com/ZyBye/asteria">GitHub</a></nav>
+</header>
+<main>
+  <section class="hero">
+    <canvas id="sky" aria-hidden="true"></canvas>
+    <div class="wrap">
+      <h1>Meet Asteria</h1>
+      <p>Choose where Roblox lives and how your launcher behaves, then jump in and play.</p>
+      <div class="actions">
+        <a class="btn" data-download href="https://github.com/ZyBye/asteria/releases/latest">Download for Windows</a>
+        <a class="link" href="#inside">See what’s inside</a>
+      </div>
+      <small id="version">Installer is about 4 MB</small>
+    </div>
+  </section>
+
+  <section id="inside" class="wrap">
+    <h2>A look inside</h2>
+    <p class="lead">Pick a tab, just like in the app.</p>
+    <div class="tour">
+      <div id="tabs" role="tablist" aria-label="Asteria tabs"></div>
+      <div id="panel" role="tabpanel" tabindex="0">
+        <figure class="window">
+          <img id="shot" alt="" hidden>
+          <div id="empty" hidden><img src="assets/logo.png" alt=""><span></span></div>
+        </figure>
+        <h3 id="title"></h3>
+        <ul id="points"></ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="end wrap">
+    <h2>Ready when you are</h2>
+    <a class="btn" data-download href="https://github.com/ZyBye/asteria/releases/latest">Download for Windows</a>
+  </section>
+</main>
+<footer class="wrap"><span>Asteria is not affiliated with Roblox Corporation.</span><a href="https://github.com/ZyBye/asteria/releases">All releases</a></footer>
+<script src="stars.js"></script>
+<script src="main.js"></script>
+<script src="blackhole.js"></script>
+</body>
+</html>
